@@ -1,0 +1,7 @@
+# Core functionality - changes here impact everyone
+/src/app.py                 @shazidzone
+/src/backend/database.py    @shazidzone
+/src/backend/routers/auth.py @shazidzone
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @shazidzone
